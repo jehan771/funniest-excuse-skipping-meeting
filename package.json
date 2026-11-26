@@ -1,0 +1,1 @@
+{"description":"make.fun entry: one funny line, an excuse for skipping a pointless meeting","license":"MIT","main":"main.ts","name":"funniest-excuse-skipping-meeting","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
